@@ -2,7 +2,6 @@
 # grössten gemeinsamen Teiler der beiden Zahlen mit print() ausgibt.
 # Dazu kannst du den Euklidischen Algorithmus benutzen, welchen du entweder aus dem
 # Mathematikunterricht kennst oder sonst sicher im Internet findest.
-from contextlib import nullcontext
 
 # GGT nach Euklid:
 # Eingabe: a, b ∈ N
