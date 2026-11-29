@@ -3,7 +3,7 @@
 # aus dem random Modul.
 # a. Benutze ausschliesslich die randrange() Funktion, um dies zu erreichen.
 # b. Lies die Dokumentation des random Moduls und versuche jene Funktion zu finden, mit welcher du
-# die Aufgabe am einfachsten lösten kannst. (Das heisst mit möglichst wenig Programmcode)
+# die Aufgabe am einfachsten lösen kannst. (Das heisst mit möglichst wenig Programmcode)
 
 from random import randrange, sample
 
