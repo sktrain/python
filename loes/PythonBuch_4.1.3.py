@@ -17,16 +17,17 @@ print(liste_a[0], liste_a[1], liste_a[2])
 # Noten einliest und anschliessend die notwendige Berechnung macht.
 # Wir möchten dieses Programm nun anpassen, so dass die Noten in einer Liste gespeichert werden.
 
-liste = []
+# liste = []
 note1 = float(input("erste Note: "))
 note2 = float(input("zweite Note: "))
 note3 = float(input("dritte Note: "))
-liste.extend([note1, note2, note3])
+# liste.extend([note1, note2, note3])
+liste = [note1, note2, note3]
 
 durchschnitt = float(input("gewünschter Durchschnitt: "))
 
 # Formel (note1 + note2 + note3 + x ) / 4 = durchschnitt
-x = durchschnitt * 4 - (note1 + note2 + note3)
+x = durchschnitt * 4 - (liste[0] + liste[1] + liste[2])
 
 print("notwendige 4.Note:", x)
 

@@ -9,7 +9,7 @@ eingabe = input("Gib einen Text ein: ")
 # Dem Text wird ein Ausrufezeichen angehängt.
 # Ergebnis wird mit print() auf dem Bildschirm ausgegeben.
 
-ergebnis = eingabe.upper()+"!"
+ergebnis = eingabe.capitalize()+"!"
 print(ergebnis)
 
 ##################################################################################
