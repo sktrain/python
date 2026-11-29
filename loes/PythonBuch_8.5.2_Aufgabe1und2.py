@@ -20,7 +20,7 @@ class Motorrad():
 ### Aufgabe 1
 motrad = Motorrad("KTM", 950)
 
-# motrad.set_hubraum(600)     # unerwünscht, aber möglich
+# motrad.set_hubraum(600)    
 #
 # motrad.__hubraum += 400     # so nicht möglich
 #
