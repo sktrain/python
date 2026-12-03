@@ -13,33 +13,3 @@
 # in einem Dictionary bequem auf sie zugreifen können. Als kleine Zugabe werden wir
 # das Programm noch dahingehend erweitern, dass der Benutzer das Programm nach
 # der Übersetzung eines englischen Begriffs fragen kann.
-
-# Das empfohlene Schließen der Datei können wir automatisieren
-# statt:
-
-# fobj = open("woerterbuch.txt", "r")
-#     # Mache etwas mit fobj
-# fobj.close()
-
-# benutzen wir einen sog. Kontext-Manager
-# with open("woerterbuch.txt", "r") as fobj:
-
-woerter = {}
-with open("woerterbuch.txt", "r") as fobj:
-    for line in fobj:
-        line = line.strip()
-        zuordnung = line.split(" ")
-        if len(zuordnung) == 2: # betrachte nur gültige Zeilen
-            woerter[zuordnung[0]] = zuordnung[1]
-# jetzt ist die Datei wieder geschlossen und das Dictionary aufgebaut
-
-# Nun zur Suche im Dictionary
-while True:
-    try:
-        wort = input("Geben Sie ein Wort ein: ")
-        if wort not in woerter:
-            raise ValueError
-        print("Das deutsche Wort lautet:", woerter[wort])
-        break
-    except ValueError:
-        print("Wort wurde nicht gefunden")
